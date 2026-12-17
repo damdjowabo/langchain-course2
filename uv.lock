@@ -381,6 +381,7 @@ dependencies = [
     { name = "langchain-ollama" },
     { name = "langchain-openai" },
     { name = "python-dotenv" },
+    { name = "truststore" },
 ]
 
 [package.metadata]
@@ -392,6 +393,7 @@ requires-dist = [
     { name = "langchain-ollama", specifier = ">=1.2.0" },
     { name = "langchain-openai", specifier = ">=1.8.10" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "truststore", specifier = ">=0.10.5" },
 ]
 
 [[package]]
